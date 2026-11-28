@@ -65,6 +65,7 @@ table=(
     "book-appearance|An EPUB with the appearance sheet open (A)"
     "book-highlights|An EPUB with a highlight made (H) and the highlights list open (L)"
     "book-keys|An EPUB with the key list open (K)"
+    "pdf-page|A PDF open on a page"
     "comic-page|A comic open on a page"
     "comic-zoomed|A comic page zoomed in (pinch, or Z)"
     "comic-contents|A comic with Contents and bookmarks open (T)"

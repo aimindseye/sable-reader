@@ -1,6 +1,6 @@
 # Sable Reader: User Guide
 
-How to install and use Sable Reader on a keyboard phone such as the Zinwa Q25 or the Unihertz Titan 2. The Reader opens books (EPUB), comics (CBZ and CBR) and audiobooks (M4B). It is an offline app: it asks for no internet, no camera and no storage permission, and your library never leaves the phone.
+How to install and use Sable Reader on a keyboard phone such as the Zinwa Q25 or the Unihertz Titan 2. The Reader opens books (EPUB), PDFs, comics (CBZ and CBR) and audiobooks (M4B). It is an offline app: it asks for no internet, no camera and no storage permission, and your library never leaves the phone.
 
 This guide follows the layout of the [Vaachak Mobile guide](https://github.com/vaachak-platform/vaachak-mobile/blob/main/docs/USER_GUIDE.md) that the Reader grew out of, without its AI and sync chapters: Sable Reader has no AI features, no account and no network. The pictures below are made with `bash tools/screenshots.sh` (see [Taking the screenshots](#taking-the-screenshots)); until a picture is added to `docs/images/` its link is empty.
 
@@ -125,6 +125,12 @@ Press A (or Settings in the book's top bar) for the book's own look. **Display**
 
 Back, Contents, Bookmarks, Highlights, Search and Settings (under More options).
 
+### PDFs
+
+A PDF opens the same way but has only page features: turn pages with the arrows, Space or Page Up / Page Down, **T** for the page list and bookmarks, **Go to page** to jump, **B** to bookmark, **K** for the keys. PDFs have no text search, highlights, dictionary or appearance settings.
+
+![A PDF](images/pdf-page.png)
+
 ## Reading a comic
 
 ![A comic page](images/comic-page.png)
@@ -234,6 +240,8 @@ Profiles give each reader their own library, progress and settings on one phone.
 
 Settings > Library > Library backup (Create backup, Restore from backup) writes your library list, reading positions, bookmarks, highlights, collections and per-title settings to a file you choose, and reads one back. A restored title has no file yet: tap it and choose its file (or folder) again to link it.
 
+![Backup](images/backup.png)
+
 ## Keys at a glance
 
 | Where | Keys |
@@ -242,6 +250,7 @@ Settings > Library > Library backup (Create backup, Restore from backup) writes 
 | Book | Arrows or Space page, T contents, A appearance, S text size, B bookmark, F find, H highlight, L highlights, D dictionary, V read aloud, K keys |
 | Comic | Arrows page, Z / X / 0 zoom, A mode and fit, B bookmark |
 | Audiobook | Space play/pause, arrows skip, N / P chapter, T chapters, B bookmark, A playback |
+| PDF | Arrows or Space page, T pages, B bookmark |
 | Anywhere | Escape or Back closes, then leaves |
 
 ## Taking the screenshots
