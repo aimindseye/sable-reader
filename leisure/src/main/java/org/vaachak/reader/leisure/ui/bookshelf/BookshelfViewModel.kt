@@ -266,6 +266,23 @@ class BookshelfViewModel @Inject constructor(
             .onFailure { _snackbarMessage.value = it.message ?: "Failed to import" }
     }
 
+    /** Adds the files the reader ticked in the Add list, one after the other, and reports once. */
+    fun importBooks(uris: List<Uri>) = viewModelScope.launch {
+        var added = 0
+        var last = ""
+        val problems = mutableListOf<String>()
+        uris.forEach { uri ->
+            libraryRepository.importBook(uri)
+                .onSuccess { added++; last = it }
+                .onFailure { problems += it.message ?: "Failed to import" }
+        }
+        _snackbarMessage.value = when {
+            uris.size == 1 -> if (added == 1) last else problems.first()
+            problems.isEmpty() -> "Added $added of ${uris.size}"
+            else -> "Added $added of ${uris.size}. ${problems.first()}"
+        }
+    }
+
     fun importBook(uri: Uri) = viewModelScope.launch {
         libraryRepository.importBook(uri)
             .onSuccess { _snackbarMessage.value = it }

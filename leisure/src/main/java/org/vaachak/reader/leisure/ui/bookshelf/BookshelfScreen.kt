@@ -99,6 +99,7 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import org.sableos.reader.layout.ReaderLayoutProfile
 import org.sableos.reader.model.PublicationKind
+import org.sableos.reader.ui.SupportedFilePicker
 import org.sableos.reader.layout.rememberReaderLayoutProfile
 import org.sableos.reader.library.LibraryFilters
 import org.vaachak.reader.core.domain.model.BookEntity
@@ -165,6 +166,23 @@ fun BookshelfScreen(
 
     val launcher = rememberLauncherForActivityResult(contract = ActivityResultContracts.OpenDocument()) { uri: Uri? ->
         uri?.let { viewModel.importBook(it) }
+    }
+
+    // The Add button lists only the files this tab can open (SupportedFilePicker); "All files" falls back to Android's picker.
+    var showAddList by remember { mutableStateOf(false) }
+    if (showAddList) {
+        SupportedFilePicker(
+            scope = state.scope,
+            onPick = { uris ->
+                showAddList = false
+                viewModel.importBooks(uris)
+            },
+            onBrowseAll = {
+                showAddList = false
+                launcher.launch(addMimeTypes(state.scope))
+            },
+            onDismiss = { showAddList = false },
+        )
     }
 
     val folderLauncher = rememberLauncherForActivityResult(contract = ActivityResultContracts.OpenDocumentTree()) { tree: Uri? ->
@@ -275,7 +293,7 @@ fun BookshelfScreen(
                 if (selectedTab == SHELF_TAB && state.selectedStackName == null) {
                     BookshelfAddButtons(
                         onAddFolder = { folderLauncher.launch(null) },
-                        onAddBook = { launcher.launch(addMimeTypes(state.scope)) }
+                        onAddBook = { showAddList = true }
                     )
                 }
             }

@@ -56,13 +56,15 @@ The top bar has four tabs: Books, Comics, Audio and Settings. Books shows the wh
 
 ## Adding books, comics and audiobooks
 
-Press the **+** button at the bottom right. Android's file picker opens and shows only the files the current tab can read:
+Press the **+** button at the bottom right. The Reader shows a list of only the files the current tab can open, so other files in the folder stay hidden:
 
-| Tab | The picker shows |
+| Tab | The list shows |
 | --- | --- |
 | Books | EPUB files |
 | Comics | CBZ and CBR files |
 | Audio | M4B files |
+
+The first time, press **Choose folder** and pick the folder that holds your files (Downloads, for example); the Reader remembers it. Open sub-folders by tapping them, tick one or more files and press **Add**. **Change folder** picks another folder. If a file does not appear because your phone labels it oddly, or lives somewhere else, **All files…** opens Android's own file picker, which shows other files greyed out or hidden depending on the phone; the Reader checks the file name and says if it cannot use a file.
 
 ![Adding a book](images/add-books.png)
 
@@ -70,7 +72,7 @@ Press the **+** button at the bottom right. Android's file picker opens and show
 
 ![Adding an audiobook](images/add-audio.png)
 
-Some phones' file apps label a comic archive or an audiobook as a generic archive or binary file, so those can still appear in the Comics and Audio pickers; the Reader checks the file name and tells you if it cannot use a file. The folder button next to **+** adds a whole folder at once: the Reader imports every book, comic and audiobook it finds there.
+The folder button next to **+** adds a whole folder at once: the Reader imports every book, comic and audiobook it finds there.
 
 ## Reading a book
 
