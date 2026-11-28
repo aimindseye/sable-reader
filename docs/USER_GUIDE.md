@@ -240,6 +240,8 @@ Profiles give each reader their own library, progress and settings on one phone.
 
 Settings > Library > Library backup (Create backup, Restore from backup) writes your library list, reading positions, bookmarks, highlights, collections and per-title settings to a file you choose, and reads one back. A restored title has no file yet: tap it and choose its file (or folder) again to link it.
 
+![Backup](images/backup.png)
+
 
 ## Keys at a glance
 
