@@ -6,7 +6,7 @@
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 [![Android 11+](https://img.shields.io/badge/Android-11%2B-3DDC84.svg)](docs/USER_GUIDE.md)
 
-A keyboard-first reader for BlackBerry-style Android phones. It opens **EPUB** books, **PDFs**, **comics** (CBZ and CBR) and **audiobooks** (M4B), and is driven from the physical keys and the trackpad as well as by touch. It was first written for [SableOS](https://github.com/aimindseye/zinwaq25-sableos) and lives here so it installs on stock firmware too.
+A keyboard-first reader for BlackBerry-style Android phones. It opens **EPUB** books, **comics** (CBZ and CBR) and **audiobooks** (M4B), and is driven from the physical keys and the trackpad as well as by touch. It was first written for [SableOS](https://github.com/aimindseye/zinwaq25-sableos) and lives here so it installs on stock firmware too.
 
 It is an offline app: no internet, no camera, no account, no storage permission. Your library, progress, bookmarks and highlights stay on the phone.
 
@@ -14,7 +14,6 @@ It is an offline app: no internet, no camera, no account, no storage permission.
 
 - **Library**: one shelf for books, comics and audiobooks, with Books, Comics and Audio tabs, search, filters, sorting, Smart Stacks by author or series, and a cover for every title. The **+** button only offers the files the tab can open.
 - **Books**: contents, find, bookmarks, tagged highlights (exportable to Markdown), a dictionary (built-in or StarDict), read-aloud with Android's own text-to-speech, and full control of fonts, spacing and margins per book.
-- **PDFs**: page view with a page list, go-to-page and bookmarks.
 - **Comics**: paged left to right or right to left (manga), vertical pager, continuous scroll and webtoon; whole-page or page-width fit; pinch and keyboard zoom.
 - **Audiobooks**: chapters, bookmarks, speed from 0.5x to 3x, skip lengths, a sleep timer, and playback with the screen off.
 - **Keyboard first**: every screen works from the keys; K shows the keys of the screen you are on. Phones without arrow keys move with I J K L.
@@ -41,7 +40,7 @@ The Reader reads which phone it runs on and fits its layout and keys to it throu
 
 ## Status
 
-The SableOS 2.0 Reader is ported (EPUB, PDF, comics, audiobooks, library keys), with device profiles, themes, the setup wizard and an accessibility pass in. The first release is not out yet. TalkBack and the other phones' profiles still need checking on real devices; see the [roadmap](docs/ROADMAP.md).
+The SableOS 2.0 Reader is ported (EPUB, comics, audiobooks, library keys), with device profiles, themes, the setup wizard and an accessibility pass in. The first release is not out yet. TalkBack and the other phones' profiles still need checking on real devices; see the [roadmap](docs/ROADMAP.md).
 
 ## Documentation
 
