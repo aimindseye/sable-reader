@@ -7,10 +7,10 @@ import org.junit.Test
 
 class SupportedFilesTest {
     @Test
-    fun booksOfferOnlyEpub() {
+    fun booksOfferEpubAndPdf() {
         assertTrue(SupportedFiles.matches("Dune.epub", null))
         assertTrue(SupportedFiles.matches("Dune.EPUB", null))
-        assertFalse(SupportedFiles.matches("Dune.pdf", null))
+        assertTrue(SupportedFiles.matches("Dune.pdf", null))
         assertFalse(SupportedFiles.matches("Dune.cbz", null))
     }
 
@@ -32,6 +32,6 @@ class SupportedFilesTest {
     fun namesWithoutAnExtensionNeverMatch() {
         assertFalse(SupportedFiles.matches(null, null))
         assertFalse(SupportedFiles.matches("epub", null))
-        assertEquals(setOf("epub"), SupportedFiles.extensions(PublicationKind.EPUB))
+        assertEquals(setOf("epub", "pdf"), SupportedFiles.extensions(PublicationKind.EPUB))
     }
 }

@@ -60,7 +60,7 @@ Press the **+** button at the bottom right. The Reader shows a list of only the 
 
 | Tab | The list shows |
 | --- | --- |
-| Books | EPUB files |
+| Books | EPUB and PDF files |
 | Comics | CBZ and CBR files |
 | Audio | M4B files |
 

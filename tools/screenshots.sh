@@ -48,7 +48,7 @@ table=(
     "books-search|The Books tab with search open (press /) and a word typed"
     "comics|The Comics tab"
     "audio|The Audio tab"
-    "add-books|The Add button's list on the Books tab (only EPUB files show)"
+    "add-books|The Add button's list on the Books tab (only EPUB and PDF files show)"
     "add-comics|The Add button's list on the Comics tab (only CBZ and CBR show)"
     "add-audio|The Add button's list on the Audio tab (only M4B shows)"
     "settings|The Settings tab, App page"
