@@ -25,3 +25,7 @@ The version is never edited in a source file. You give it to the release script,
 3. Publish with the `gh release create` command the script prints.
 
 Release notes go in `docs/releases/v<version>.md`.
+
+## Google developer verification
+
+`leisure/src/main/assets/adi-registration.properties` holds the account identifier Google's Android Developer Console asks for to verify ownership of `org.sableos.reader`. It ships inside every APK, and the file name must stay exactly that. To verify, upload any release APK signed with the key above (the one `build-release.sh` produces works).
